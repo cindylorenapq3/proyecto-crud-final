@@ -1,0 +1,15 @@
+Este directorio está destinado para videos locales del proyecto PsicoSalud.
+
+Actualmente, el proyecto utiliza videos embebidos de YouTube.
+
+Si deseas agregar videos locales:
+- Formatos recomendados: MP4, WebM
+- Optimizar para web (compresión adecuada)
+- Considerar múltiples resoluciones para diferentes dispositivos
+- Agregar subtítulos cuando sea posible
+
+Tipos de videos sugeridos:
+- Presentación del centro
+- Testimonios de pacientes (con consentimiento)
+- Videos educativos sobre salud mental
+- Tours virtuales de las instalaciones

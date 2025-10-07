@@ -1,0 +1,14 @@
+Este directorio contiene las imágenes del proyecto PsicoSalud.
+
+Por ahora, el proyecto utiliza imágenes de Unsplash mediante URLs.
+Para la versión de producción, descarga y guarda las imágenes localmente aquí.
+
+Imágenes recomendadas para el proyecto:
+- Logo de la empresa
+- Fotos del equipo
+- Imágenes de las instalaciones
+- Recursos gráficos para servicios
+- Banners y sliders
+
+Formatos recomendados: JPG, PNG, WebP
+Optimizar todas las imágenes antes de subirlas para mejorar el rendimiento del sitio.

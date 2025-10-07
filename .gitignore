@@ -1,0 +1,49 @@
+# Archivos de configuración sensibles
+config/conexion.php
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+error_log
+access_log
+
+# Archivos temporales de PHP
+*.tmp
+*.temp
+.phpunit.result.cache
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# Directorios de dependencias (si se usan en el futuro)
+vendor/
+node_modules/
+
+# Archivos de entorno
+.env
+.env.local
+.env.development
+.env.production
+
+# Uploads (si se implementa subida de archivos)
+uploads/*
+!uploads/.gitkeep
+
+# Cache
+cache/
+tmp/
